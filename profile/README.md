@@ -1,4 +1,4 @@
-![Magdala Labs. Observe. Question. Verify.](https://raw.githubusercontent.com/Magda-la/.github/main/profile/magdalene-oxblood.png)
+![Magdala Labs. Observe. Question. Verify.](https://raw.githubusercontent.com/Magda-la/.github/main/profile/inclination.png)
 
 # Magdala Labs
 
