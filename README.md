@@ -2,6 +2,8 @@
 
 # Magdala Labs | Organisation brief
 
+*Observe. Question. Verify.*
+
 Magdala Labs is an independent intelligence laboratory. Our aim is to make reliable machine intelligence practical on hardware people control.
 
 We investigate three questions:
