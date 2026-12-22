@@ -1,3 +1,5 @@
+![Magdala Labs. Observe. Question. Verify.](https://raw.githubusercontent.com/Magda-la/.github/main/profile/magdalene-vellum.png)
+
 # Magdala Labs | Organisation brief
 
 Magdala Labs is an independent intelligence laboratory. Our aim is to make reliable machine intelligence practical on hardware people control.

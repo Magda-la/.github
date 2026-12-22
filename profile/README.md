@@ -1,3 +1,5 @@
+![Magdala Labs. Observe. Question. Verify.](https://raw.githubusercontent.com/Magda-la/.github/main/profile/magdalene-oxblood.png)
+
 # Magdala Labs
 
 **An independent intelligence laboratory.** We study how small models, ordinary software and parallel computation can work together to answer questions reliably.
