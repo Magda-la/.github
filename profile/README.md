@@ -1,14 +1,20 @@
-# Magda.la
+# Magdala Labs
 
-An independent intelligence lab studying how software can make smaller models more useful, reliable and efficient.
+**An independent intelligence laboratory.** We study how small models, ordinary software and parallel computation can work together to answer questions reliably.
 
-**Our research question:** When should a model answer directly, when should it hand the work to software, and how can we check the result?
+When someone asks for next month’s orders, a model can interpret the question. A forecasting method can compare its past errors with a simple baseline. And if a month is missing, the most useful answer may be a request for the missing figure.
 
-## Projects
+## Our founding projects
 
-- **TokenFoundry** selects a method for a question, runs bounded calculations and checks the evidence before returning an answer.
-- [**Flashpoint**](https://github.com/GitDakky/flashpoint) distributes independent tasks across isolated workers and records their results.
+| Project | What it does | Try it |
+| :--- | :--- | :--- |
+| [TokenFoundry](https://github.com/Magda-la/tokenfoundry) | Routes a request to a calculation, a forecast or a local model through one API. | [Forecast orders without a GPU](https://github.com/Magda-la/examples#forecast-monthly-orders) |
+| [Flashpoint](https://github.com/Magda-la/flashpoint) | Runs independent jobs across workers and records the result of each job. | [Run a WebAssembly job and retrieve its receipt](https://github.com/Magda-la/examples#verify-a-saved-result) |
 
-## What we measure
+Both projects run independently. We are testing when distributing work is worth the extra time it takes to schedule and check it.
 
-We compare different approaches on the same unseen tasks. We report correct answers, errors, abstentions and requests for clarification separately. We measure end-to-end time and cost per verified result, not just how quickly workers start.
+## How we work
+
+We start with a simple baseline. We count wrong answers, clarifications and abstentions separately. We measure the time and cost of getting a verified result, including failed attempts.
+
+[Research protocols](https://github.com/Magda-la/research) · [Run the checks](https://github.com/Magda-la/benchmarks) · [Developer examples](https://github.com/Magda-la/examples)
