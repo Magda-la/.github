@@ -1,4 +1,4 @@
-# Magdala Labs
+# Magda.la
 
 An independent intelligence lab studying how software can make smaller models more useful, reliable and efficient.
 
