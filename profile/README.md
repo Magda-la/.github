@@ -19,6 +19,10 @@ When someone asks for next month’s orders, a model can interpret the question.
 
 Both projects run independently. We are testing when distributing work is worth the extra time it takes to schedule and check it.
 
+## Current research: checking evidence
+
+If a team reports a test as complete and later withdraws the result, which record should an assistant cite? We study how to trace a claim to its original source, recognise corrections and flag unresolved questions for review. Two answers from the same model are not independent confirmation.
+
 ## How we work
 
 We start with a simple baseline. We count wrong answers, clarifications and abstentions separately. We measure the time and cost of getting a verified result, including failed attempts.
