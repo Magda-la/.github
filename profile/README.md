@@ -6,6 +6,8 @@
 
 **An independent intelligence laboratory.** We study how small models, ordinary software and parallel computation can work together to answer questions reliably.
 
+[Lab website](https://magda.la/) · [Code and research](https://magda-la.github.io/) · [Contact](https://magda.la/#contact)
+
 When someone asks for next month’s orders, a model can interpret the question. A forecasting method can compare its past errors with a simple baseline. And if a month is missing, the most useful answer may be a request for the missing figure.
 
 ## Our founding projects
